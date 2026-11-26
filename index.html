@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Los Arcanos · el-ermitanho</title>
+<meta name="description" content="Catálogo de los Arcanos: apps Android, herramientas para Windows y extensiones para el editor, una carta del tarot por proyecto.">
+<meta property="og:title" content="Los Arcanos · el-ermitanho">
+<meta property="og:description" content="Una carta de los Arcanos Mayores por proyecto: apps Android, Windows y extensiones para VS Code y Kiro.">
+<meta property="og:image" content="https://el-ermitanho.github.io/avatar.png">
+<link rel="icon" href="avatar.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+  :root {
+    --noche: #1f2a5c; --durazno: #f4a582;
+    --bg: #fbf6f1; --panel: #ffffff; --texto: #1f2440; --tenue: #5b5f7a; --borde: #e9ddd2;
+    --acento: #b8542a; --chip: #f3e6db; --chip-texto: #4a3426; --sombra: 0 6px 24px rgba(31,42,92,.10);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #121838; --panel: #1a2250; --texto: #ece6f2; --tenue: #a3abd6; --borde: #2c3a78;
+      --acento: #f4a582; --chip: #26326b; --chip-texto: #e3dcf0; --sombra: 0 6px 24px rgba(0,0,0,.35);
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #121838; --panel: #1a2250; --texto: #ece6f2; --tenue: #a3abd6; --borde: #2c3a78;
+    --acento: #f4a582; --chip: #26326b; --chip-texto: #e3dcf0; --sombra: 0 6px 24px rgba(0,0,0,.35);
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--texto);
+    font: 16px/1.6 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  a { color: var(--acento); }
+  .envoltura { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  h1, h2 { font-family: "Cormorant Garamond", Georgia, serif; text-wrap: balance; line-height: 1.15; }
+
+  header { padding-block: 24px 8px; }
+  .banner { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: var(--sombra); }
+  .intro { display: flex; gap: 20px; align-items: center; margin-top: 22px; flex-wrap: wrap; }
+  .intro img { width: 84px; height: 84px; border-radius: 50%; box-shadow: var(--sombra); }
+  .intro div { flex: 1; min-width: 240px; }
+  .intro h1 { margin: 0; font-size: 2.1rem; }
+  .intro p { margin: 4px 0 0; color: var(--tenue); max-width: 65ch; }
+  .enlaces { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+  .enlaces a { font-size: .85rem; text-decoration: none; background: var(--chip); color: var(--chip-texto); padding: 4px 12px; border-radius: 999px; }
+  .enlaces a:hover { outline: 1px solid var(--acento); }
+
+  .controles { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); padding-block: 14px; margin-top: 18px; border-bottom: 1px solid var(--borde); display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .controles button { font: inherit; font-size: .9rem; border: 1px solid var(--borde); background: var(--panel); color: var(--texto); padding: 6px 14px; border-radius: 999px; cursor: pointer; }
+  .controles button[aria-pressed="true"] { background: var(--noche); color: #fff; border-color: var(--noche); }
+  :root[data-theme="dark"] .controles button[aria-pressed="true"] { background: var(--durazno); color: var(--noche); border-color: var(--durazno); }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .controles button[aria-pressed="true"] { background: var(--durazno); color: var(--noche); border-color: var(--durazno); } }
+  .controles input { font: inherit; font-size: .9rem; flex: 1; min-width: 160px; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--borde); background: var(--panel); color: var(--texto); }
+  .cuenta { font-size: .85rem; color: var(--tenue); }
+
+  .mazo { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 20px; padding-block: 24px; }
+  .carta { background: var(--panel); border: 1px solid var(--borde); border-radius: 16px; box-shadow: var(--sombra); display: flex; gap: 14px; padding: 14px; min-width: 0; }
+  .carta img { width: 92px; height: 151px; border-radius: 8px; flex: none; }
+  .carta .cuerpo { min-width: 0; display: flex; flex-direction: column; }
+  .romano { font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; color: var(--acento); font-weight: 600; }
+  .carta h3 { margin: 2px 0 4px; font-size: 1.05rem; }
+  .carta p { margin: 0; font-size: .9rem; color: var(--tenue); }
+  .etiquetas { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px; }
+  .etiquetas span { font-size: .72rem; background: var(--chip); color: var(--chip-texto); padding: 1px 8px; border-radius: 999px; }
+  .acciones { display: flex; flex-wrap: wrap; gap: 6px 12px; margin-top: auto; padding-top: 10px; font-size: .85rem; font-weight: 500; }
+  .acciones a { text-decoration: none; }
+  .acciones a:hover { text-decoration: underline; }
+  .privado { font-size: .8rem; color: var(--tenue); font-style: italic; }
+  .subdito { font-size: .8rem; color: var(--tenue); margin-top: 6px; }
+
+  section.tema { background: var(--panel); border: 1px solid var(--borde); border-radius: 16px; box-shadow: var(--sombra); padding: 20px; display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  section.tema img { width: 88px; height: 88px; }
+  section.tema div { flex: 1; min-width: 240px; }
+  section.tema h2 { margin: 0 0 4px; font-size: 1.6rem; }
+  section.tema p { margin: 0; color: var(--tenue); max-width: 65ch; }
+
+  .libres { color: var(--tenue); font-size: .9rem; padding-block: 18px 6px; }
+  footer { border-top: 1px solid var(--borde); margin-top: 28px; padding-block: 18px 28px; font-size: .85rem; color: var(--tenue); }
+  footer button { font: inherit; font-size: .85rem; background: none; border: 1px solid var(--borde); color: var(--tenue); border-radius: 999px; padding: 2px 10px; cursor: pointer; }
+  @media (max-width: 600px) { .controles { position: static; } .intro img { width: 64px; height: 64px; } }
+  .vacio { color: var(--tenue); padding: 20px 0; }
+</style>
+</head>
+<body>
+<div class="envoltura">
+  <header>
+    <img class="banner" src="banner.svg" alt="IX · El Ermitaño — el-ermitanho: backend que aprende Android, un arcano a la vez" width="1200" height="360">
+    <div class="intro">
+      <img src="avatar.png" alt="Búho de el-ermitanho" width="84" height="84">
+      <div>
+        <h1>Los Arcanos</h1>
+        <p>Cada proyecto tiene su carta de los Arcanos Mayores. La carta es la plataforma original; las versiones para otras plataformas son ramas de la misma carta.</p>
+        <div class="enlaces">
+          <a href="https://github.com/el-ermitanho">GitHub</a>
+          <a href="https://marketplace.visualstudio.com/publishers/el-ermitanho">VS Code Marketplace</a>
+          <a href="https://open-vsx.org/namespace/el-ermitanho">Open VSX</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="controles" role="toolbar" aria-label="Filtrar el mazo">
+    <button type="button" data-filtro="todas" aria-pressed="true">Todas</button>
+    <button type="button" data-filtro="android" aria-pressed="false">Android</button>
+    <button type="button" data-filtro="windows" aria-pressed="false">Windows</button>
+    <button type="button" data-filtro="editor" aria-pressed="false">Editor</button>
+    <button type="button" data-filtro="apk" aria-pressed="false">Con APK</button>
+    <input type="search" id="buscar" placeholder="Buscar carta o proyecto…" aria-label="Buscar">
+    <span class="cuenta" id="cuenta"></span>
+  </div>
+
+  <main>
+    <div class="mazo" id="mazo"></div>
+    <p class="vacio" id="vacio" hidden>Ninguna carta coincide.</p>
+
+    <section class="tema" id="arcanos-theme">
+      <img src="arcanos-theme.svg" alt="" width="88" height="88">
+      <div>
+        <h2>Arcanos Theme</h2>
+        <p>El mazo hecho tema de color para el editor: Arcanos, La Luna, La Estrella, El Ermitaño, El Sol y La Emperatriz. Contraste revisado (texto ≥ 7:1, código ≥ 4,5:1).</p>
+        <div class="enlaces">
+          <a href="https://marketplace.visualstudio.com/items?itemName=el-ermitanho.arcanos-theme">VS Code Marketplace</a>
+          <a href="https://open-vsx.org/extension/el-ermitanho/arcanos-theme">Open VSX (Kiro, VSCodium, Cursor)</a>
+          <a href="https://github.com/el-ermitanho/arcanos-theme">Código</a>
+        </div>
+      </div>
+    </section>
+
+    <p class="libres" id="libres"></p>
+  </main>
+
+  <footer>
+    Ilustraciones propias en duotono · azul noche <code>#1f2a5c</code> y durazno <code>#f4a582</code>.
+    Las apps Android se instalan desde el APK de cada release «ultima» (permitir instalar apps de este origen).
+    <button type="button" id="tema">Cambiar a oscuro</button>
+  </footer>
+</div>
+
+<script>
+const GH = "https://github.com/el-ermitanho/";
+const apk = (repo, archivo) => `${GH}${repo}/releases/download/ultima/${archivo}`;
+
+// El mazo. Para agregar un proyecto: una entrada aquí y su carta en cartas/.
+const cartas = [
+  { n: 0, carta: "El Loco", proyecto: "El Mazo", img: "00-el-loco.svg", tipo: ["android"],
+    desc: "Todas las cartas en un solo lugar: abre cada app, revisa sus permisos y si hay versión nueva.",
+    tags: ["Android", "Kotlin", "Compose"], repo: "mazo-android", apk: apk("mazo-android", "el-mazo.apk") },
+  { n: 1, carta: "El Mago", proyecto: "El Mago", img: "01-el-mago.svg", tipo: ["windows", "android"],
+    desc: "Escribe en el PC desde el celular: burbuja flotante, por el Wi-Fi de la casa.",
+    tags: ["Windows", "Android", "C#", "Kotlin"], repo: "el-mago" },
+  { n: 2, carta: "La Sacerdotisa", proyecto: "La Sacerdotisa", img: "02-la-sacerdotisa.svg", tipo: ["android", "windows"],
+    desc: "Corrector que explica el porqué de cada error: mayúsculas, tildes, palabras que se confunden.",
+    tags: ["Extensión", "Windows", "Android", "LanguageTool"], repo: "sacerdotisa" },
+  { n: 3, carta: "La Emperatriz", proyecto: "La Emperatriz", img: "03-la-emperatriz.svg", tipo: ["android"],
+    desc: "Lista de compras por proyectos; dictas lo que necesitas y Gemini busca los precios.",
+    tags: ["Android", "Kotlin", "Gemini"], repo: "emperatriz-android", apk: apk("emperatriz-android", "la-emperatriz.apk") },
+  { n: 4, carta: "El Emperador", proyecto: "El Emperador", img: "04-el-emperador.svg", tipo: ["android"],
+    desc: "Inventario de la casa por espacios, orientación y soleamiento.",
+    tags: ["Android", "Kotlin", "Compose"], repo: "emperador-android" },
+  { n: 5, carta: "El Hierofante", proyecto: "CodeLock", img: "05-el-hierofante.svg", tipo: ["android", "windows"],
+    desc: "Una pregunta de programación cada vez que desbloqueas el celular (y el PC).",
+    tags: ["Android", "Kotlin", "Windows"], repo: "codelock-android", rama: ["Rama Windows", "codelock-windows"] },
+  { n: 6, carta: "Los Enamorados", proyecto: "Los Enamorados", img: "06-los-enamorados.svg", tipo: ["android"],
+    desc: "Habla directo con el smartwatch: pasos, pulso, presión, clima y avisos, sin la app del fabricante.",
+    tags: ["Android", "Kotlin", "Bluetooth LE"], repo: "los-enamorados-android", apk: apk("los-enamorados-android", "los-enamorados.apk") },
+  { n: 7, carta: "El Carro", proyecto: "El Carro", img: "07-el-carro.svg", tipo: ["android"],
+    desc: "Rutas alternativas en carro y moto, con varias paradas.",
+    tags: ["Android", "Kotlin", "Mapas"], repo: "el-carro-android", apk: apk("el-carro-android", "el-carro.apk") },
+  { n: 9, carta: "El Ermitaño", proyecto: "Este catálogo", img: "09-el-ermitano.svg", tipo: ["editor"],
+    desc: "El perfil y este catálogo: el farol que muestra el mazo completo.",
+    tags: ["Web", "GitHub Pages"], repo: "el-ermitanho.github.io" },
+  { n: 10, carta: "La Rueda de la Fortuna", proyecto: "GirarPantalla", img: "10-la-rueda.svg", tipo: ["windows"],
+    desc: "Gira la pantalla de Windows con un atajo de teclado.",
+    tags: ["Windows", "PowerShell", "C#"], repo: "girar-pantalla" },
+  { n: 11, carta: "La Justicia", proyecto: "La Justicia", img: "11-la-justicia.svg", tipo: ["editor"],
+    desc: "Revisa lo que vas a commitear (claves, archivos sensibles, depuración) y sugiere el mensaje.",
+    tags: ["VS Code", "Kiro", "Visual Studio", "Gemini"], repo: "justicia" },
+  { n: 17, carta: "La Estrella", proyecto: "AudioNovel", img: "17-la-estrella.svg", tipo: ["android", "windows"],
+    desc: "Traduce novelas ligeras y las convierte en audio para escucharlas en el celular.",
+    tags: ["Python", "FastAPI", "Android"], privado: true },
+  { n: 18, carta: "La Luna", proyecto: "La Luna", img: "18-la-luna.svg", tipo: ["android"],
+    desc: "Checks del día y tipos de día que se repiten (viaje, trabajo…); avisa si algo se cruza.",
+    tags: ["Android", "Kotlin", "Compose"], repo: "la-luna-android", apk: apk("la-luna-android", "la-luna.apk") },
+  { n: 19, carta: "El Sol", proyecto: "El Sol", img: "19-el-sol.svg", tipo: ["editor"],
+    desc: "Arma los escenarios de prueba, los automatiza (Playwright y Maestro) y entrega el informe en PDF.",
+    tags: ["VS Code", "Kiro", "Playwright", "Maestro"], repo: "el-sol" },
+  { n: 20, carta: "El Juicio", proyecto: "MicCheck", img: "20-el-juicio.svg", tipo: ["android"],
+    desc: "Diagnostica el micrófono del celular y sugiere qué hacer si falla.",
+    tags: ["Android", "Kotlin", "AudioRecord"], repo: "miccheck-android" },
+  { n: 21, carta: "El Mundo", proyecto: "El Mundo", img: "21-el-mundo.svg", tipo: ["editor"],
+    desc: "Valida en tu máquina antes del push, el PR y el CI: impacto, merge y despliegue.",
+    tags: ["Node", "VS Code", "Kiro", "AWS CDK"], privado: true,
+    subdito: "Súbdito: El Transeúnte, su proyecto de prueba (de paso)." },
+];
+const libres = [8, 12, 13, 15, 16];
+
+const romano = n => { if (!n) return "0"; let r = "", x = n;
+  for (const [v, s] of [[10,"X"],[9,"IX"],[5,"V"],[4,"IV"],[1,"I"]]) while (x >= v) { r += s; x -= v; } return r; };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function tarjeta(c) {
+  const acciones = [];
+  if (c.repo) acciones.push(`<a href="${GH}${c.repo}">Código</a>`);
+  if (c.apk) acciones.push(`<a href="${c.apk}">Descargar APK</a>`);
+  if (c.rama) acciones.push(`<a href="${GH}${c.rama[1]}">${esc(c.rama[0])}</a>`);
+  return `<article class="carta" id="carta-${c.n}">
+    <img src="cartas/${c.img}" alt="${romano(c.n)} · ${esc(c.carta)}" width="92" height="151" loading="lazy">
+    <div class="cuerpo">
+      <span class="romano">${romano(c.n)} · ${esc(c.carta)}</span>
+      <h3>${esc(c.proyecto)}</h3>
+      <p>${esc(c.desc)}</p>
+      <div class="etiquetas">${c.tags.map(t => `<span>${esc(t)}</span>`).join("")}</div>
+      ${c.subdito ? `<div class="subdito">${esc(c.subdito)}</div>` : ""}
+      <div class="acciones">${acciones.join("") || '<span class="privado">Repositorio privado</span>'}</div>
+    </div>
+  </article>`;
+}
+
+const mazo = document.getElementById("mazo");
+const cuenta = document.getElementById("cuenta");
+const vacio = document.getElementById("vacio");
+let filtro = "todas";
+
+function pintar() {
+  const q = document.getElementById("buscar").value.trim().toLowerCase();
+  const visibles = cartas.filter(c =>
+    (filtro === "todas" || (filtro === "apk" ? !!c.apk : c.tipo.includes(filtro))) &&
+    (!q || [c.carta, c.proyecto, c.desc, romano(c.n), ...c.tags].join(" ").toLowerCase().includes(q)));
+  mazo.innerHTML = visibles.map(tarjeta).join("");
+  vacio.hidden = visibles.length > 0;
+  cuenta.textContent = `${visibles.length} de ${cartas.length} cartas`;
+}
+
+document.querySelectorAll("[data-filtro]").forEach(b => b.addEventListener("click", () => {
+  filtro = b.dataset.filtro;
+  document.querySelectorAll("[data-filtro]").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+  pintar();
+}));
+document.getElementById("buscar").addEventListener("input", pintar);
+document.getElementById("libres").textContent =
+  `Cartas libres, esperando su proyecto: ${libres.map(romano).join(", ")}.`;
+
+// Tema claro/oscuro: sigue al sistema; el botón lo fija (se recuerda si el navegador lo permite).
+const raiz = document.documentElement, botonTema = document.getElementById("tema");
+const oscuroAhora = () => raiz.dataset.theme ? raiz.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+const rotular = () => botonTema.textContent = oscuroAhora() ? "Cambiar a claro" : "Cambiar a oscuro";
+try { const t = localStorage.getItem("tema"); if (t) raiz.dataset.theme = t; } catch (e) {}
+botonTema.addEventListener("click", () => {
+  raiz.dataset.theme = oscuroAhora() ? "light" : "dark";
+  try { localStorage.setItem("tema", raiz.dataset.theme); } catch (e) {}
+  rotular();
+});
+rotular();
+pintar();
+</script>
+</body>
+</html>
