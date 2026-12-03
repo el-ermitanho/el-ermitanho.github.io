@@ -1,0 +1,17 @@
+{
+  "apps": {
+    "com.davidsant7e.mazo": {
+      "apkUrl": "https://github.com/el-ermitanho/mazo-android/releases/download/ultima/el-mazo.apk",
+      "appId": "com.davidsant7e.mazo",
+      "commitDate": "2026-12-03T12:24:23-05:00",
+      "minSdk": 26,
+      "nombre": "0 · El Mazo",
+      "notas": "Merge pull request #4 from el-ermitanho/ota-verificacion",
+      "sha256": "d54f167c4fcb4554d8179c3eaf2dd07c6c69e2ab6a7ac3817ffee785cfcfd38c",
+      "versionCode": 12,
+      "versionName": "0.3.0"
+    }
+  },
+  "generatedAt": "2026-12-03T17:25:54Z",
+  "schemaVersion": 1
+}
