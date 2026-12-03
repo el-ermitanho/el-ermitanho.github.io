@@ -10,8 +10,19 @@
       "sha256": "d54f167c4fcb4554d8179c3eaf2dd07c6c69e2ab6a7ac3817ffee785cfcfd38c",
       "versionCode": 12,
       "versionName": "0.3.0"
+    },
+    "io.github.el_ermitanho.mazo": {
+      "apkUrl": "https://github.com/el-ermitanho/mazo-android/releases/download/ultima/el-mazo.apk",
+      "appId": "io.github.el_ermitanho.mazo",
+      "commitDate": "2026-12-03T16:12:11-05:00",
+      "minSdk": 26,
+      "nombre": "0 · El Mazo",
+      "notas": "Merge pull request #5 from el-ermitanho/paquete-el-ermitanho",
+      "sha256": "0e84878cb3bdccb03b98ebfda642c500a2e0065211b436134ec3d166c234a2f7",
+      "versionCode": 14,
+      "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-03T17:25:54Z",
+  "generatedAt": "2026-12-03T21:14:20Z",
   "schemaVersion": 1
 }
