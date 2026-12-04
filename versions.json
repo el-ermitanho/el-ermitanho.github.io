@@ -33,6 +33,17 @@
       "versionCode": 7,
       "versionName": "0.1.0"
     },
+    "io.github.el_ermitanho.emperador.app": {
+      "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/el-emperador-ultima/el-emperador.apk",
+      "appId": "io.github.el_ermitanho.emperador.app",
+      "commitDate": "2026-12-04T18:15:23-05:00",
+      "minSdk": 26,
+      "nombre": "El Emperador",
+      "notas": "Configurar identidad Android y OTA",
+      "sha256": "0ae78188754bdceaa41c45104bdb70568f8fd9f2e29384a4d8496d49233c498e",
+      "versionCode": 5,
+      "versionName": "0.1.0"
+    },
     "io.github.el_ermitanho.laestrella.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/la-estrella-ultima/audionovel.apk",
       "appId": "io.github.el_ermitanho.laestrella.app",
@@ -56,6 +67,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-04T23:33:24Z",
+  "generatedAt": "2026-12-04T23:34:51Z",
   "schemaVersion": 1
 }
