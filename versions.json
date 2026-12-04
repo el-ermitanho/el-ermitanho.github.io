@@ -33,6 +33,17 @@
       "versionCode": 7,
       "versionName": "0.1.0"
     },
+    "io.github.el_ermitanho.eljuicio.app": {
+      "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/el-juicio-ultima/el-juicio.apk",
+      "appId": "io.github.el_ermitanho.eljuicio.app",
+      "commitDate": "2026-12-04T18:17:22-05:00",
+      "minSdk": 26,
+      "nombre": "XX · El Juicio",
+      "notas": "Renombrar app a El Juicio y preparar OTA",
+      "sha256": "2041bec4310541724042de54be69e3b191f0927a5835e9c129b5eb25113dcb47",
+      "versionCode": 8,
+      "versionName": "0.1"
+    },
     "io.github.el_ermitanho.emperador.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/el-emperador-ultima/el-emperador.apk",
       "appId": "io.github.el_ermitanho.emperador.app",
@@ -67,6 +78,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-04T23:34:51Z",
+  "generatedAt": "2026-12-04T23:37:33Z",
   "schemaVersion": 1
 }
