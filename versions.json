@@ -22,6 +22,17 @@
       "versionCode": 7,
       "versionName": "0.1.0"
     },
+    "io.github.el_ermitanho.elcarro.app": {
+      "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/el-carro-ultima/el-carro.apk",
+      "appId": "io.github.el_ermitanho.elcarro.app",
+      "commitDate": "2026-12-04T18:15:14-05:00",
+      "minSdk": 26,
+      "nombre": "El Carro",
+      "notas": "Configurar identidad Android y OTA",
+      "sha256": "f01ec14d29d039ee5360440da1158e67d8fb5c5d5adf17e541b53816f1eafc46",
+      "versionCode": 7,
+      "versionName": "0.1.0"
+    },
     "io.github.el_ermitanho.laestrella.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/la-estrella-ultima/audionovel.apk",
       "appId": "io.github.el_ermitanho.laestrella.app",
@@ -45,6 +56,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-04T23:30:51Z",
+  "generatedAt": "2026-12-04T23:33:24Z",
   "schemaVersion": 1
 }
