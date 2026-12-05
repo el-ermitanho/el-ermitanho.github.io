@@ -69,12 +69,12 @@
     "io.github.el_ermitanho.laluna.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/la-luna-ultima/la-luna.apk",
       "appId": "io.github.el_ermitanho.laluna.app",
-      "commitDate": "2026-12-04T18:16:11-05:00",
+      "commitDate": "2026-12-04T21:56:36-05:00",
       "minSdk": 26,
       "nombre": "La Luna",
-      "notas": "Configurar identidad Android y OTA",
-      "sha256": "ae533f48a6a8b3b7b143e3ca7f7fa1b196aca335d581b45863de6d1a18ea6518",
-      "versionCode": 4,
+      "notas": "Merge pull request #1 from el-ermitanho/migracion-datos-app-vieja",
+      "sha256": "dc92f857d82298916a4e86cb82215e9d37bd10b12f5ec54b3073a085560382e5",
+      "versionCode": 6,
       "versionName": "0.1"
     },
     "io.github.el_ermitanho.losenamorados.app": {
@@ -100,6 +100,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-05T02:57:18Z",
+  "generatedAt": "2026-12-05T02:58:26Z",
   "schemaVersion": 1
 }
