@@ -36,12 +36,12 @@
     "io.github.el_ermitanho.emperador.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/el-emperador-ultima/el-emperador.apk",
       "appId": "io.github.el_ermitanho.emperador.app",
-      "commitDate": "2026-12-04T18:15:23-05:00",
+      "commitDate": "2026-12-04T21:57:15-05:00",
       "minSdk": 26,
       "nombre": "El Emperador",
-      "notas": "Configurar identidad Android y OTA",
-      "sha256": "0ae78188754bdceaa41c45104bdb70568f8fd9f2e29384a4d8496d49233c498e",
-      "versionCode": 5,
+      "notas": "Merge pull request #2 from el-ermitanho/migracion-datos-app-vieja",
+      "sha256": "4b37056cc6417f9180e8e7ac7e758e339cf2deee968a2cdb7b99a8af41811490",
+      "versionCode": 7,
       "versionName": "0.1.0"
     },
     "io.github.el_ermitanho.emperatriz.app": {
@@ -100,6 +100,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-05T02:59:06Z",
+  "generatedAt": "2026-12-05T02:59:24Z",
   "schemaVersion": 1
 }
