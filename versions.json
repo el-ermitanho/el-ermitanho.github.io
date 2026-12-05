@@ -58,12 +58,12 @@
     "io.github.el_ermitanho.laestrella.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/la-estrella-ultima/audionovel.apk",
       "appId": "io.github.el_ermitanho.laestrella.app",
-      "commitDate": "2026-12-04T14:49:27-05:00",
+      "commitDate": "2026-12-04T21:55:04-05:00",
       "minSdk": 26,
       "nombre": "XVII · La Estrella",
-      "notas": "se quita",
-      "sha256": "48eb30f96aab9d3fe15b8558a247ec141f82a0f37692802f73a5e6d92bc7813b",
-      "versionCode": 18,
+      "notas": "Merge pull request #5 from el-ermitanho/migracion-datos-app-vieja",
+      "sha256": "66972c5ff196c080511ec0a4a42d2db5bf4565b42ee41c5c4cb83ed361404294",
+      "versionCode": 20,
       "versionName": "0.5.0"
     },
     "io.github.el_ermitanho.laluna.app": {
@@ -100,6 +100,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-05T02:59:24Z",
+  "generatedAt": "2026-12-05T02:59:31Z",
   "schemaVersion": 1
 }
