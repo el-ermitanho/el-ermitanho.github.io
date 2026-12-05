@@ -3,12 +3,12 @@
     "io.github.el_ermitanho.codelock.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/codelock-ultima/codelock.apk",
       "appId": "io.github.el_ermitanho.codelock.app",
-      "commitDate": "2026-12-04T18:14:32-05:00",
+      "commitDate": "2026-12-04T21:56:17-05:00",
       "minSdk": 26,
       "nombre": "V · CodeLock",
-      "notas": "Configurar identidad Android y OTA",
-      "sha256": "59c4a091ba4dee3361c49ee8d90fcee17222847b2b95fdb15eceae67d5017d7a",
-      "versionCode": 7,
+      "notas": "Merge pull request #3 from el-ermitanho/migracion-datos-app-vieja",
+      "sha256": "b66b0bf3ace467926c658a7c489ddb06f7da87ce559b17e0c36fc97a087e3cf8",
+      "versionCode": 9,
       "versionName": "0.1.0"
     },
     "io.github.el_ermitanho.elcarro.app": {
@@ -100,6 +100,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-05T02:58:26Z",
+  "generatedAt": "2026-12-05T02:58:33Z",
   "schemaVersion": 1
 }
