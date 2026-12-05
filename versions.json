@@ -47,12 +47,12 @@
     "io.github.el_ermitanho.emperatriz.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/la-emperatriz-ultima/la-emperatriz.apk",
       "appId": "io.github.el_ermitanho.emperatriz.app",
-      "commitDate": "2026-12-04T18:15:33-05:00",
+      "commitDate": "2026-12-04T21:57:03-05:00",
       "minSdk": 26,
       "nombre": "La Emperatriz",
-      "notas": "Configurar identidad Android y OTA",
-      "sha256": "0d362582fd3105489aef9825fb7ac491433c2b29fe8cfc4e9eb5f88ed96d066d",
-      "versionCode": 7,
+      "notas": "Merge pull request #2 from el-ermitanho/migracion-datos-app-vieja",
+      "sha256": "bfc24584df720027982669543a2cbd85bb87f45a74d7da6d6ac2b86903299573",
+      "versionCode": 9,
       "versionName": "0.2.0"
     },
     "io.github.el_ermitanho.laestrella.app": {
@@ -100,6 +100,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-05T02:58:33Z",
+  "generatedAt": "2026-12-05T02:59:06Z",
   "schemaVersion": 1
 }
