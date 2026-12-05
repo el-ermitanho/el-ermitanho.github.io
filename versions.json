@@ -94,12 +94,11 @@
       "commitDate": "2026-12-05T13:32:46-05:00",
       "minSdk": 26,
       "nombre": "0 · El Mazo",
-      "notas": "Merge pull request #9 from el-ermitanho/queries-paquetes-nuevos",
-      "sha256": "e08dfdfd63bd5eb3e0c5c32205c5d6426dd65143d20145982df2ea5794a96445",
+      "sha256": "5bb30873534da385bd1f428c2e753b40ea4a2b3360f4a82800652539d531f1e3",
       "versionCode": 23,
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-05T18:35:33Z",
+  "generatedAt": "2026-12-05T18:37:56Z",
   "schemaVersion": 1
 }
