@@ -14,12 +14,12 @@
     "io.github.el_ermitanho.elcarro.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/el-carro-ultima/el-carro.apk",
       "appId": "io.github.el_ermitanho.elcarro.app",
-      "commitDate": "2026-12-04T18:15:14-05:00",
+      "commitDate": "2026-12-04T21:57:36-05:00",
       "minSdk": 26,
       "nombre": "El Carro",
-      "notas": "Configurar identidad Android y OTA",
-      "sha256": "f01ec14d29d039ee5360440da1158e67d8fb5c5d5adf17e541b53816f1eafc46",
-      "versionCode": 7,
+      "notas": "Merge pull request #2 from el-ermitanho/migracion-datos-app-vieja",
+      "sha256": "04dfc53c1918ad2bf3b06b5e03119c90805e36e00d74b8e7e7560aaae0cbce9c",
+      "versionCode": 9,
       "versionName": "0.1.0"
     },
     "io.github.el_ermitanho.eljuicio.app": {
@@ -100,6 +100,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-05T02:59:31Z",
+  "generatedAt": "2026-12-05T02:59:48Z",
   "schemaVersion": 1
 }
