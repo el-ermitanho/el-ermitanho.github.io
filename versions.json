@@ -91,15 +91,15 @@
     "io.github.el_ermitanho.mazo": {
       "apkUrl": "https://github.com/el-ermitanho/mazo-android/releases/download/ultima/el-mazo.apk",
       "appId": "io.github.el_ermitanho.mazo",
-      "commitDate": "2026-12-04T21:58:05-05:00",
+      "commitDate": "2026-12-05T13:32:46-05:00",
       "minSdk": 26,
       "nombre": "0 · El Mazo",
-      "notas": "Merge pull request #6 from el-ermitanho/migracion-y-la-estrella",
-      "sha256": "f97f0321f1befc8190b3e1dd1e786ba3ae23d58ae28c403145fab880c72b6eff",
-      "versionCode": 18,
+      "notas": "Merge pull request #9 from el-ermitanho/queries-paquetes-nuevos",
+      "sha256": "e08dfdfd63bd5eb3e0c5c32205c5d6426dd65143d20145982df2ea5794a96445",
+      "versionCode": 23,
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-05T03:00:29Z",
+  "generatedAt": "2026-12-05T18:35:33Z",
   "schemaVersion": 1
 }
