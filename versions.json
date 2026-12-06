@@ -36,12 +36,12 @@
     "io.github.el_ermitanho.emperador.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/el-emperador-ultima/el-emperador.apk",
       "appId": "io.github.el_ermitanho.emperador.app",
-      "commitDate": "2026-12-06T16:06:51-05:00",
+      "commitDate": "2026-12-06T16:31:39-05:00",
       "minSdk": 26,
       "nombre": "El Emperador",
-      "notas": "Merge pull request #3 from el-ermitanho/seguridad/registro-oculta-secretos",
-      "sha256": "08610f6664259f70d486a846b9e2b6c97c301abab66b921504d3d7035b225a6f",
-      "versionCode": 9,
+      "notas": "Merge pull request #4 from el-ermitanho/seguridad/acciones-fijadas",
+      "sha256": "7e63eaf136e0bdf71fcc2e5bc5063ac772d7d373062492d0bf0128d912adee37",
+      "versionCode": 11,
       "versionName": "0.1.0"
     },
     "io.github.el_ermitanho.emperatriz.app": {
@@ -100,6 +100,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-06T21:34:02Z",
+  "generatedAt": "2026-12-06T21:34:12Z",
   "schemaVersion": 1
 }
