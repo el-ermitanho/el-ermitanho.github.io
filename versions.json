@@ -91,14 +91,15 @@
     "io.github.el_ermitanho.mazo": {
       "apkUrl": "https://github.com/el-ermitanho/mazo-android/releases/download/ultima/el-mazo.apk",
       "appId": "io.github.el_ermitanho.mazo",
-      "commitDate": "2026-12-05T13:32:46-05:00",
+      "commitDate": "2026-12-06T16:09:43-05:00",
       "minSdk": 26,
       "nombre": "0 · El Mazo",
-      "sha256": "5bb30873534da385bd1f428c2e753b40ea4a2b3360f4a82800652539d531f1e3",
-      "versionCode": 23,
+      "notas": "Merge pull request #10 from el-ermitanho/seguridad/registro-oculta-secretos",
+      "sha256": "f7fb7e34de018680e95c344d12e637c4773fb73706ee67ba192d6d346bc51aeb",
+      "versionCode": 25,
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-06T21:11:31Z",
+  "generatedAt": "2026-12-06T21:11:34Z",
   "schemaVersion": 1
 }
