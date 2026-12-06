@@ -14,12 +14,12 @@
     "io.github.el_ermitanho.elcarro.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/el-carro-ultima/el-carro.apk",
       "appId": "io.github.el_ermitanho.elcarro.app",
-      "commitDate": "2026-12-06T15:58:08-05:00",
+      "commitDate": "2026-12-06T16:31:32-05:00",
       "minSdk": 26,
       "nombre": "El Carro",
-      "notas": "Merge pull request #3 from el-ermitanho/seguridad/registro-oculta-secretos",
-      "sha256": "89f80baeb1efaf92a063bd2c0bb421a10ce10c69c595965d62caf75d9a0c1201",
-      "versionCode": 11,
+      "notas": "Merge pull request #4 from el-ermitanho/seguridad/acciones-fijadas",
+      "sha256": "aa468a0c0935d953e1719955137ed8cc7b5a229658442e22fb4716a71f3148be",
+      "versionCode": 13,
       "versionName": "0.1.0"
     },
     "io.github.el_ermitanho.eljuicio.app": {
@@ -100,6 +100,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-06T21:30:59Z",
+  "generatedAt": "2026-12-06T21:34:02Z",
   "schemaVersion": 1
 }
