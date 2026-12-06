@@ -69,12 +69,12 @@
     "io.github.el_ermitanho.laluna.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/la-luna-ultima/la-luna.apk",
       "appId": "io.github.el_ermitanho.laluna.app",
-      "commitDate": "2026-12-06T16:08:48-05:00",
+      "commitDate": "2026-12-06T16:31:51-05:00",
       "minSdk": 26,
       "nombre": "La Luna",
-      "notas": "Merge pull request #2 from el-ermitanho/seguridad/registro-oculta-secretos",
-      "sha256": "5d7f34c30fc4c776d6a5ac731614ad8c7950394e97f147e6960aec30c6c47e05",
-      "versionCode": 8,
+      "notas": "Merge pull request #3 from el-ermitanho/seguridad/acciones-fijadas",
+      "sha256": "ea6d1e5b7c309c7a43127fa03d8b9da6a45b5636d5fa0ece8388d617fc2c66a4",
+      "versionCode": 10,
       "versionName": "0.1"
     },
     "io.github.el_ermitanho.losenamorados.app": {
@@ -100,6 +100,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-06T21:34:15Z",
+  "generatedAt": "2026-12-06T21:34:30Z",
   "schemaVersion": 1
 }
