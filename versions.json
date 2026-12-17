@@ -25,12 +25,12 @@
     "io.github.el_ermitanho.eljuicio.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/el-juicio-ultima/el-juicio.apk",
       "appId": "io.github.el_ermitanho.eljuicio.app",
-      "commitDate": "2026-12-15T07:56:28-05:00",
+      "commitDate": "2026-12-17T13:10:22-05:00",
       "minSdk": 26,
       "nombre": "XX · El Juicio",
-      "notas": "Merge pull request #11 from el-ermitanho/seguridad/registro-privado",
-      "sha256": "37274e0bb198198a1526e9f264a2da864dd4a5c41dfb9d77cf4e1cf63ac10868",
-      "versionCode": 16,
+      "notas": "Merge pull request #10 from el-ermitanho/seguridad/limpieza-14dic",
+      "sha256": "9589640e201f8c6aad01fbd779a684cb882605d99c32b9be5f5164047ce64478",
+      "versionCode": 18,
       "versionName": "0.1"
     },
     "io.github.el_ermitanho.emperador.app": {
@@ -111,6 +111,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-17T18:12:02Z",
+  "generatedAt": "2026-12-17T18:12:22Z",
   "schemaVersion": 1
 }
