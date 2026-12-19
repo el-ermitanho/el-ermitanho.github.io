@@ -69,13 +69,13 @@
     "io.github.el_ermitanho.lafuerza.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/la-fuerza-ultima/la-fuerza.apk",
       "appId": "io.github.el_ermitanho.lafuerza.app",
-      "commitDate": "2026-12-17T13:11:16-05:00",
+      "commitDate": "2026-12-19T14:35:54-05:00",
       "minSdk": 26,
       "nombre": "La Fuerza",
-      "notas": "Merge pull request #5 from el-ermitanho/suscripcion-semanal",
-      "sha256": "82a992a91aa745e96a5f5aebe952ac4aa10655b5d64a2b68810c0ffb7913c428",
-      "versionCode": 15,
-      "versionName": "0.2.0"
+      "notas": "Merge pull request #6 from el-ermitanho/monitor-logica",
+      "sha256": "4630b1b927801a0a21603d0669cb01941479458a4ae6f10e38a108702f330ead",
+      "versionCode": 19,
+      "versionName": "0.3.0"
     },
     "io.github.el_ermitanho.laluna.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/la-luna-ultima/la-luna.apk",
@@ -111,6 +111,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-17T20:23:56Z",
+  "generatedAt": "2026-12-19T19:40:30Z",
   "schemaVersion": 1
 }
