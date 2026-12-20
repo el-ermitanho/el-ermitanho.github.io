@@ -47,12 +47,12 @@
     "io.github.el_ermitanho.emperatriz.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/la-emperatriz-ultima/la-emperatriz.apk",
       "appId": "io.github.el_ermitanho.emperatriz.app",
-      "commitDate": "2026-12-20T12:41:53-05:00",
+      "commitDate": "2026-12-20T13:36:03-05:00",
       "minSdk": 26,
       "nombre": "La Emperatriz",
-      "notas": "Merge pull request #12 from el-ermitanho/dependabot/github_actions/acciones-e6aa7a32e6",
-      "sha256": "267e19bdf8d824c5a65f0b140df2cb9783a2ec8ee38bfbeb225bcc657633da88",
-      "versionCode": 19,
+      "notas": "Merge pull request #13 from el-ermitanho/arcanos-ui",
+      "sha256": "bccc1456086567291797626364edb35ea98c7f02200e8f1554205b6d83ddc5c7",
+      "versionCode": 21,
       "versionName": "0.2.0"
     },
     "io.github.el_ermitanho.laestrella.app": {
@@ -111,6 +111,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-20T17:46:22Z",
+  "generatedAt": "2026-12-20T18:39:53Z",
   "schemaVersion": 1
 }
