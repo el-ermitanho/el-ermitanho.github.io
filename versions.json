@@ -91,12 +91,12 @@
     "io.github.el_ermitanho.losenamorados.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/los-enamorados-ultima/los-enamorados.apk",
       "appId": "io.github.el_ermitanho.losenamorados.app",
-      "commitDate": "2026-12-17T13:11:31-05:00",
+      "commitDate": "2026-12-20T19:11:24-05:00",
       "minSdk": 26,
       "nombre": "Los Enamorados",
-      "notas": "Merge pull request #10 from el-ermitanho/seguridad/limpieza-14dic",
-      "sha256": "91455621ea2f6d6529da9372b0bf88f8ea2e602d38867f2f74fb69f5f1a7ff62",
-      "versionCode": 25,
+      "notas": "Merge pull request #14 from el-ermitanho/arcanos-ui",
+      "sha256": "ce732cd6819ce76c748bab1e7cab70e17e59ec74e11d439d4ff015fb08e020e2",
+      "versionCode": 27,
       "versionName": "0.3.3"
     },
     "io.github.el_ermitanho.mazo": {
@@ -111,6 +111,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-21T00:14:32Z",
+  "generatedAt": "2026-12-21T00:15:26Z",
   "schemaVersion": 1
 }
