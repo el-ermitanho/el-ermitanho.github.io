@@ -12,25 +12,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://el-ermitanho.github.io/arcanos-ui/arcanos.css">
 <style>
   :root {
-    --noche: #1f2a5c; --durazno: #f4a582;
-    --bg: #fbf6f1; --panel: #ffffff; --texto: #1f2440; --tenue: #5b5f7a; --borde: #e9ddd2;
-    --acento: #b8542a; --chip: #f3e6db; --chip-texto: #4a3426; --sombra: 0 6px 24px rgba(31,42,92,.10);
-    color-scheme: light;
+    --bg: var(--fondo); --panel: var(--superficie); --texto: var(--tinta); --tenue: var(--tinta-tenue);
+    --acento: var(--acento-texto); --chip: var(--superficie-alta); --chip-texto: var(--tinta);
+    --sombra: 0 6px 24px rgba(31,42,92,.10);
   }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --bg: #121838; --panel: #1a2250; --texto: #ece6f2; --tenue: #a3abd6; --borde: #2c3a78;
-      --acento: #f4a582; --chip: #26326b; --chip-texto: #e3dcf0; --sombra: 0 6px 24px rgba(0,0,0,.35);
-      color-scheme: dark;
-    }
-  }
-  :root[data-theme="dark"] {
-    --bg: #121838; --panel: #1a2250; --texto: #ece6f2; --tenue: #a3abd6; --borde: #2c3a78;
-    --acento: #f4a582; --chip: #26326b; --chip-texto: #e3dcf0; --sombra: 0 6px 24px rgba(0,0,0,.35);
-    color-scheme: dark;
-  }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --sombra: 0 6px 24px rgba(0,0,0,.35); } }
+  :root[data-theme="dark"] { --sombra: 0 6px 24px rgba(0,0,0,.35); }
   * { box-sizing: border-box; }
   body {
     margin: 0; background: var(--bg); color: var(--texto);
@@ -178,6 +168,9 @@ const cartas = [
   { n: 9, carta: "El Ermitaño", proyecto: "Este catálogo", img: "09-el-ermitano.svg", tipo: ["editor"],
     desc: "El perfil y este catálogo: el farol que muestra el mazo completo.",
     tags: ["Web", "GitHub Pages"], repo: "el-ermitanho.github.io" },
+  { n: 9, id: "9a", carta: "El Ermitaño · IX·A", proyecto: "Arcanos UI", img: "09-el-ermitano.svg", tipo: ["editor"],
+    desc: "Colores, letras y medidas comunes de las apps de los Arcanos, generados para Android, web, Windows y VS Code.",
+    tags: ["Node", "Kotlin", "CSS", "C#"], repo: "arcanos-ui" },
   { n: 10, carta: "La Rueda de la Fortuna", proyecto: "GirarPantalla", img: "10-la-rueda.svg", tipo: ["windows"],
     desc: "Gira la pantalla de Windows con un atajo de teclado.",
     tags: ["Windows", "PowerShell", "C#"], repo: "girar-pantalla" },
@@ -212,7 +205,7 @@ function tarjeta(c) {
   if (c.repo) acciones.push(`<a href="${GH}${c.repo}">Código</a>`);
   if (c.apk) acciones.push(`<a href="${c.apk}">Descargar APK</a>`);
   if (c.rama) acciones.push(`<a href="${GH}${c.rama[1]}">${esc(c.rama[0])}</a>`);
-  return `<article class="carta" id="carta-${c.n}">
+  return `<article class="carta" id="carta-${c.id ?? c.n}">
     <img src="cartas/${c.img}" alt="${romano(c.n)} · ${esc(c.carta)}" width="92" height="151" loading="lazy">
     <div class="cuerpo">
       <span class="romano">${romano(c.n)} · ${esc(c.carta)}</span>
