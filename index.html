@@ -177,6 +177,9 @@ const cartas = [
   { n: 11, carta: "La Justicia", proyecto: "La Justicia", img: "11-la-justicia.svg", tipo: ["editor"],
     desc: "Revisa lo que vas a commitear (claves, archivos sensibles, depuración) y sugiere el mensaje.",
     tags: ["VS Code", "Kiro", "Visual Studio", "Gemini"], repo: "justicia" },
+  { n: 12, carta: "El Colgado", proyecto: "El Colgado", img: "12-el-colgado.svg", tipo: ["android"],
+    desc: "Guarda con la voz una duda para revisar después, o la dirección donde estás, sin mirar la pantalla.",
+    tags: ["Android", "Kotlin", "Voz", "Mapas"], repo: "el-colgado-android", apk: `${GH}el-ermitanho.github.io/releases/download/el-colgado-ultima/el-colgado.apk` },
   { n: 17, carta: "La Estrella", proyecto: "AudioNovel", img: "17-la-estrella.svg", tipo: ["android", "windows"],
     desc: "Traduce novelas ligeras y las convierte en audio para escucharlas en el celular.",
     tags: ["Python", "FastAPI", "Android"], privado: true },
@@ -194,7 +197,7 @@ const cartas = [
     tags: ["Node", "VS Code", "Kiro", "AWS CDK"], privado: true,
     subdito: "Súbdito: El Transeúnte, su proyecto de prueba (de paso)." },
 ];
-const libres = [12, 13, 15, 16];
+const libres = [13, 15, 16];
 
 const romano = n => { if (!n) return "0"; let r = "", x = n;
   for (const [v, s] of [[10,"X"],[9,"IX"],[5,"V"],[4,"IV"],[1,"I"]]) while (x >= v) { r += s; x -= v; } return r; };
