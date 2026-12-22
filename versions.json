@@ -47,12 +47,12 @@
     "io.github.el_ermitanho.emperador.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/el-emperador-ultima/el-emperador.apk",
       "appId": "io.github.el_ermitanho.emperador.app",
-      "commitDate": "2026-12-20T19:11:26-05:00",
+      "commitDate": "2026-12-22T18:19:26-05:00",
       "minSdk": 26,
       "nombre": "El Emperador",
-      "notas": "Merge pull request #13 from el-ermitanho/arcanos-ui",
-      "sha256": "016adf3f48eaabcd1641b955abaeb215ba22dcd4abc3b2373f39fa7e2ccdfd03",
-      "versionCode": 17,
+      "notas": "Merge pull request #14 from el-ermitanho/gradle/jvm-del-daemon",
+      "sha256": "93071b0fa6290fe88cbab8807afb438918aca463008f8ad41d41c570ad2b27c5",
+      "versionCode": 19,
       "versionName": "0.1.0"
     },
     "io.github.el_ermitanho.emperatriz.app": {
@@ -122,6 +122,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-22T23:12:17Z",
+  "generatedAt": "2026-12-22T23:21:24Z",
   "schemaVersion": 1
 }
