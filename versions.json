@@ -3,12 +3,12 @@
     "io.github.el_ermitanho.codelock.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/codelock-ultima/codelock.apk",
       "appId": "io.github.el_ermitanho.codelock.app",
-      "commitDate": "2026-12-22T18:28:53-05:00",
+      "commitDate": "2026-12-22T21:14:22-05:00",
       "minSdk": 26,
       "nombre": "V · CodeLock",
-      "notas": "Merge pull request #15 from el-ermitanho/pruebas/caso-duplicadas",
-      "sha256": "7a939d43d2da6076ede5657529cce6de80f6bc82af361bdaf59b2fb0405e2d75",
-      "versionCode": 24,
+      "notas": "Merge pull request #13 from el-ermitanho/dependabot/github_actions/acciones-e6aa7a32e6",
+      "sha256": "24bab2ea1dbce6b3b49cadf5cf4bb27115f8cc032553b8a85b418d5625b3c93f",
+      "versionCode": 26,
       "versionName": "0.1.0"
     },
     "io.github.el_ermitanho.elcarro.app": {
@@ -122,6 +122,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-23T02:18:30Z",
+  "generatedAt": "2026-12-23T02:18:52Z",
   "schemaVersion": 1
 }
