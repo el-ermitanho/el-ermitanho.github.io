@@ -14,12 +14,12 @@
     "io.github.el_ermitanho.elcarro.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/el-carro-ultima/el-carro.apk",
       "appId": "io.github.el_ermitanho.elcarro.app",
-      "commitDate": "2026-12-22T18:19:08-05:00",
+      "commitDate": "2026-12-22T21:15:04-05:00",
       "minSdk": 26,
       "nombre": "El Carro",
-      "notas": "Merge pull request #14 from el-ermitanho/gradle/jvm-del-daemon",
-      "sha256": "24ea44e0b8810d14dd545057baa0910a66bdf7731ddbbaa1e54f159dc1ebdfa2",
-      "versionCode": 21,
+      "notas": "Merge pull request #12 from el-ermitanho/dependabot/github_actions/acciones-e6aa7a32e6",
+      "sha256": "ddf682488a2a5e6a6b2325759344542130b1d4e8b3cd20c4c29c14d2f6a53b96",
+      "versionCode": 23,
       "versionName": "0.1.0"
     },
     "io.github.el_ermitanho.elcolgado.app": {
@@ -122,6 +122,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-23T02:18:52Z",
+  "generatedAt": "2026-12-23T02:19:36Z",
   "schemaVersion": 1
 }
