@@ -69,12 +69,12 @@
     "io.github.el_ermitanho.laestrella.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/la-estrella-ultima/audionovel.apk",
       "appId": "io.github.el_ermitanho.laestrella.app",
-      "commitDate": "2026-12-20T21:40:58-05:00",
+      "commitDate": "2026-12-22T21:14:40-05:00",
       "minSdk": 26,
       "nombre": "XVII · La Estrella",
-      "notas": "Merge pull request #17 from el-ermitanho/arcanos-ui",
-      "sha256": "a2ba26bfbccee4cfe809f02a62c3e6d03ff4105a7148101885be7ee744b6609e",
-      "versionCode": 36,
+      "notas": "Merge pull request #15 from el-ermitanho/dependabot/github_actions/acciones-e6aa7a32e6",
+      "sha256": "a0ddb482c582fc53105cebe329f8647d6bf935c936cd4c35112d2cee1c719ad3",
+      "versionCode": 38,
       "versionName": "0.5.0"
     },
     "io.github.el_ermitanho.lafuerza.app": {
@@ -122,6 +122,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-23T02:20:13Z",
+  "generatedAt": "2026-12-23T02:21:37Z",
   "schemaVersion": 1
 }
