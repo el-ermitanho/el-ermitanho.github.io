@@ -65,6 +65,7 @@
   .subdito { font-size: .8rem; color: var(--tenue); margin-top: 6px; }
 
   section.tema { background: var(--panel); border: 1px solid var(--borde); border-radius: 16px; box-shadow: var(--sombra); padding: 20px; display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  section.tema + section.tema { margin-top: 20px; }
   section.tema img { width: 88px; height: 88px; }
   section.tema div { flex: 1; min-width: 240px; }
   section.tema h2 { margin: 0 0 4px; font-size: 1.6rem; }
@@ -118,6 +119,17 @@
           <a href="https://marketplace.visualstudio.com/items?itemName=el-ermitanho.arcanos-theme">VS Code Marketplace</a>
           <a href="https://open-vsx.org/extension/el-ermitanho/arcanos-theme">Open VSX (Kiro, VSCodium, Cursor)</a>
           <a href="https://github.com/el-ermitanho/arcanos-theme">Código</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="tema" id="estudios">
+      <img src="estudios.svg" alt="" width="88" height="88">
+      <div>
+        <h2>Estudios</h2>
+        <p>Docker desde cero, fase por fase, con una aplicación de notas como hilo conductor: Compose, seguridad, CI/CD, respaldos y Kubernetes.</p>
+        <div class="enlaces">
+          <a href="https://github.com/el-ermitanho/docker-learning">Docker Learning</a>
         </div>
       </div>
     </section>

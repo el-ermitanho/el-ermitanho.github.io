@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f2a5c"/><stop offset="0.8" stop-color="#2a3368"/><stop offset="1" stop-color="#6b5470"/>
+    </linearGradient>
+  </defs>
+  <rect x="58" y="14" width="140" height="228" rx="18" fill="url(#g)" stroke="#f4a582" stroke-width="6"/>
+  <rect x="72" y="28" width="112" height="200" rx="10" fill="none" stroke="#f4a582" stroke-opacity=".45" stroke-width="2"/>
+  <!-- estrella -->
+  <path d="M128 58 l8 22 22 8 -22 8 -8 22 -8 -22 -22 -8 22 -8z" fill="#f4a582"/>
+  <!-- libro abierto -->
+  <path d="M128 150 Q106 136 82 142 V192 Q106 186 128 200 Q150 186 174 192 V142 Q150 136 128 150 Z" fill="#f4a582"/>
+  <path d="M128 150 V200 M94 156 Q106 154 117 160 M94 170 Q106 168 117 174 M162 156 Q150 154 139 160 M162 170 Q150 168 139 174" fill="none" stroke="#1f2a5c" stroke-width="4" stroke-linecap="round"/>
+</svg>
