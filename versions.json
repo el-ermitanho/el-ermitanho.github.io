@@ -124,15 +124,15 @@
     "io.github.el_ermitanho.mazo": {
       "apkUrl": "https://github.com/el-ermitanho/mazo-android/releases/download/ultima/el-mazo.apk",
       "appId": "io.github.el_ermitanho.mazo",
-      "commitDate": "2026-12-23T09:59:16-05:00",
+      "commitDate": "2026-12-23T09:59:36-05:00",
       "minSdk": 26,
       "nombre": "0 · El Mazo",
-      "notas": "Merge pull request #26 from el-ermitanho/mazo/apk-colgado-templanza",
-      "sha256": "1521bb2fd4eeb11fd72ef42befa1e06e6279cf9ece693064e1ed4c11724cb463",
-      "versionCode": 58,
+      "notas": "Merge pull request #27 from el-ermitanho/mazo/pantalla-mas-limpia",
+      "sha256": "0945351022c9259066aa12965fdfea109f4f26f22afcb3ddd7d4ad5c41393f0d",
+      "versionCode": 60,
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-23T15:01:23Z",
+  "generatedAt": "2026-12-23T15:03:27Z",
   "schemaVersion": 1
 }
