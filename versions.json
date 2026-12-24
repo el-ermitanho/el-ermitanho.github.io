@@ -3,12 +3,12 @@
     "io.github.el_ermitanho.codelock.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/codelock-ultima/codelock.apk",
       "appId": "io.github.el_ermitanho.codelock.app",
-      "commitDate": "2026-12-23T22:23:47-05:00",
+      "commitDate": "2026-12-23T22:24:05-05:00",
       "minSdk": 26,
       "nombre": "V · CodeLock",
-      "notas": "Merge pull request #18 from el-ermitanho/bancos/ia-intermedio",
-      "sha256": "9a61744a835aa4c14b3d8a8ac109d95b6719cfb53e0aaddf203af1190dac3e98",
-      "versionCode": 32,
+      "notas": "Merge pull request #19 from el-ermitanho/bancos/practicos",
+      "sha256": "326040ac2fe7962ca7c9b8ff3af20a5e9ee499e7d8b33f15dcac0633cc863153",
+      "versionCode": 34,
       "versionName": "0.1.0"
     },
     "io.github.el_ermitanho.elcarro.app": {
@@ -133,6 +133,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-24T03:24:59Z",
+  "generatedAt": "2026-12-24T03:26:24Z",
   "schemaVersion": 1
 }
