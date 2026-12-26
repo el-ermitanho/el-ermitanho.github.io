@@ -91,12 +91,12 @@
     "io.github.el_ermitanho.laluna.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/la-luna-ultima/la-luna.apk",
       "appId": "io.github.el_ermitanho.laluna.app",
-      "commitDate": "2026-12-24T11:07:05-05:00",
+      "commitDate": "2026-12-26T13:12:19-05:00",
       "minSdk": 26,
       "nombre": "La Luna",
-      "notas": "Merge pull request #17 from el-ermitanho/cambios-con-fecha",
-      "sha256": "0b45d4eb3bc98d1d5894c88a0d57843fee563c4d6cf50c959a0e932c42588ad7",
-      "versionCode": 26,
+      "notas": "Merge pull request #18 from el-ermitanho/conectar-el-buey",
+      "sha256": "f887b2b2661561eeb637e9184bd7c17a491be314671e8f5258e4516a415cffd0",
+      "versionCode": 28,
       "versionName": "0.1"
     },
     "io.github.el_ermitanho.latemplanza.app": {
@@ -133,6 +133,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-26T03:58:28Z",
+  "generatedAt": "2026-12-26T18:14:55Z",
   "schemaVersion": 1
 }
