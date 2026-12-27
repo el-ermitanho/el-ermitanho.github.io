@@ -3,12 +3,12 @@
     "io.github.el_ermitanho.codelock.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/codelock-ultima/codelock.apk",
       "appId": "io.github.el_ermitanho.codelock.app",
-      "commitDate": "2026-12-26T20:44:09-05:00",
+      "commitDate": "2026-12-26T20:48:16-05:00",
       "minSdk": 26,
       "nombre": "V · CodeLock",
-      "notas": "Merge pull request #22 from el-ermitanho/libros/interruptor-sin-activas",
-      "sha256": "a02e0afd912a5b99218215add094e315dea49067053f3c48b993c54bc4960364",
-      "versionCode": 40,
+      "notas": "Merge pull request #23 from el-ermitanho/pruebas/registro-claves-y-hashes",
+      "sha256": "a171d5f10f20c0fab16df187f1d2c9b77071f1d0f470142edc0c428d194270c0",
+      "versionCode": 42,
       "versionName": "0.1.0"
     },
     "io.github.el_ermitanho.elcarro.app": {
@@ -133,6 +133,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-27T01:46:53Z",
+  "generatedAt": "2026-12-27T01:50:04Z",
   "schemaVersion": 1
 }
