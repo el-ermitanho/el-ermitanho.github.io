@@ -3,12 +3,12 @@
     "io.github.el_ermitanho.codelock.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/codelock-ultima/codelock.apk",
       "appId": "io.github.el_ermitanho.codelock.app",
-      "commitDate": "2026-12-29T09:28:42-05:00",
+      "commitDate": "2026-12-29T12:46:15-05:00",
       "minSdk": 26,
       "nombre": "V · CodeLock",
-      "notas": "Merge pull request #24 from el-ermitanho/mejoras/calidad-y-pantallas",
-      "sha256": "757e310e0b3be4ff92e4c6ccfa90aa556f48ac0c83d0fe445a8a18963a870641",
-      "versionCode": 44,
+      "notas": "Merge pull request #26 from el-ermitanho/dependabot/gradle/gradle-fa8e9c7597",
+      "sha256": "b2599134a95a6dca02e45747891984bd69ced3f854b677340a658d9ea2e350cb",
+      "versionCode": 48,
       "versionName": "0.2.0"
     },
     "io.github.el_ermitanho.elcarro.app": {
@@ -133,6 +133,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-29T17:51:27Z",
+  "generatedAt": "2026-12-29T17:52:44Z",
   "schemaVersion": 1
 }
