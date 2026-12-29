@@ -102,12 +102,12 @@
     "io.github.el_ermitanho.latemplanza.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/la-templanza-ultima/la-templanza.apk",
       "appId": "io.github.el_ermitanho.latemplanza.app",
-      "commitDate": "2026-12-29T09:24:18-05:00",
+      "commitDate": "2026-12-29T12:44:59-05:00",
       "minSdk": 26,
       "nombre": "XIV · La Templanza",
-      "notas": "Merge pull request #11 from el-ermitanho/mejoras/calidad-y-pantallas",
-      "sha256": "b38a090cf8b187d7683f06ea6b10a66d5c69c9761db601f8191446904b3e86c7",
-      "versionCode": 26,
+      "notas": "Merge pull request #12 from el-ermitanho/dependabot/gradle/gradle-110f589322",
+      "sha256": "e32e932ae9e31c8bcd5698be63540dcabd2b56026016d46f52e87cc117dfd9d6",
+      "versionCode": 29,
       "versionName": "0.3.2"
     },
     "io.github.el_ermitanho.losenamorados.app": {
@@ -133,6 +133,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-29T17:48:53Z",
+  "generatedAt": "2026-12-29T17:49:24Z",
   "schemaVersion": 1
 }
