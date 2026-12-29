@@ -25,12 +25,12 @@
     "io.github.el_ermitanho.elcolgado.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/el-colgado-ultima/el-colgado.apk",
       "appId": "io.github.el_ermitanho.elcolgado.app",
-      "commitDate": "2026-12-22T17:30:00-05:00",
+      "commitDate": "2026-12-29T09:36:16-05:00",
       "minSdk": 26,
       "nombre": "El Colgado",
-      "notas": "Firmar y publicar la app para que se actualice desde El Mazo",
-      "sha256": "09b88943d4c8f917c74e1eb21a8c812504e2090f7af28f3c0841079695b10112",
-      "versionCode": 16,
+      "notas": "CI: Android Lint",
+      "sha256": "a648f9d964f2c3b690384e5345f72a26757bfface6b852b76ba3087e3761271c",
+      "versionCode": 18,
       "versionName": "0.1.0"
     },
     "io.github.el_ermitanho.eljuicio.app": {
@@ -133,6 +133,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-29T14:35:24Z",
+  "generatedAt": "2026-12-29T14:40:47Z",
   "schemaVersion": 1
 }
