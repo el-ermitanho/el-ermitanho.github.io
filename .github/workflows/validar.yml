@@ -1,0 +1,24 @@
+# El Mazo lee versions.json para actualizar las apps: aquí se revisa cada vez que cambia.
+name: validar
+
+on:
+  push:
+    branches: [main]
+    paths: [versions.json, "herramientas/**", ".github/workflows/validar.yml"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  versiones:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Pruebas del validador
+        run: python3 -m unittest discover -s herramientas -v
+      - name: Revisar versions.json y que cada APK exista
+        run: python3 herramientas/validar_versiones.py --red
