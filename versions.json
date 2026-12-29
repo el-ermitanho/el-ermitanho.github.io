@@ -69,13 +69,13 @@
     "io.github.el_ermitanho.laestrella.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/la-estrella-ultima/audionovel.apk",
       "appId": "io.github.el_ermitanho.laestrella.app",
-      "commitDate": "2026-12-29T08:56:29-05:00",
+      "commitDate": "2026-12-29T10:05:49-05:00",
       "minSdk": 26,
       "nombre": "XVII · La Estrella",
-      "notas": "Merge pull request #22 from el-ermitanho/mejoras/calidad-y-pantallas",
-      "sha256": "08f1dda53993179f1538925682bffa8a423db9f63be8d9d64d7e296b4bed2220",
-      "versionCode": 48,
-      "versionName": "0.7.0"
+      "notas": "Merge pull request #25 from el-ermitanho/saltos-en-aumento",
+      "sha256": "fd151f7abc3077a2316d8eead2d42bd5e99bbf79f84d4b4fc455bba63dee001c",
+      "versionCode": 50,
+      "versionName": "0.8.0"
     },
     "io.github.el_ermitanho.lafuerza.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/la-fuerza-ultima/la-fuerza.apk",
@@ -133,6 +133,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-29T14:44:56Z",
+  "generatedAt": "2026-12-29T15:11:35Z",
   "schemaVersion": 1
 }
