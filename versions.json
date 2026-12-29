@@ -80,12 +80,12 @@
     "io.github.el_ermitanho.lafuerza.app": {
       "apkUrl": "https://github.com/el-ermitanho/el-ermitanho.github.io/releases/download/la-fuerza-ultima/la-fuerza.apk",
       "appId": "io.github.el_ermitanho.lafuerza.app",
-      "commitDate": "2026-12-22T21:16:16-05:00",
+      "commitDate": "2026-12-29T09:41:31-05:00",
       "minSdk": 26,
       "nombre": "La Fuerza",
-      "notas": "Merge pull request #10 from el-ermitanho/dependabot/gradle/gradle-0a8b426890",
-      "sha256": "d24fb9f09a954b555d1e930434d1114edc135afe27d810b69ab88b0748175f9d",
-      "versionCode": 27,
+      "notas": "Merge pull request #11 from el-ermitanho/mejoras/calidad-y-pantallas",
+      "sha256": "f5d70d683afa375eb3b9ae411a17c7f7a97100b906d0ec56094157c500c5db69",
+      "versionCode": 29,
       "versionName": "0.3.0"
     },
     "io.github.el_ermitanho.laluna.app": {
@@ -133,6 +133,6 @@
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-29T14:40:47Z",
+  "generatedAt": "2026-12-29T14:44:56Z",
   "schemaVersion": 1
 }
