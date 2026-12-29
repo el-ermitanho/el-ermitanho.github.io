@@ -124,15 +124,15 @@
     "io.github.el_ermitanho.mazo": {
       "apkUrl": "https://github.com/el-ermitanho/mazo-android/releases/download/ultima/el-mazo.apk",
       "appId": "io.github.el_ermitanho.mazo",
-      "commitDate": "2026-12-29T08:48:05-05:00",
+      "commitDate": "2026-12-29T10:55:11-05:00",
       "minSdk": 26,
       "nombre": "0 · El Mazo",
-      "notas": "Merge pull request #28 from el-ermitanho/mejoras/calidad-y-pantallas",
-      "sha256": "abf50d04ff93c9376d22cc70b6d44ba16446411ef313ab79c82c0a34453430ab",
-      "versionCode": 62,
+      "notas": "Merge pull request #30 from el-ermitanho/dependabot/gradle/gradle-8736e006d5",
+      "sha256": "0f0c235439754b5bc395224bcbd36d7e796d89aa892a86b60c8ddee246353e48",
+      "versionCode": 65,
       "versionName": "0.3.0"
     }
   },
-  "generatedAt": "2026-12-29T15:29:46Z",
+  "generatedAt": "2026-12-29T15:59:46Z",
   "schemaVersion": 1
 }
